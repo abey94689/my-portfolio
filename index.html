@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ABINET ALEMAYEHU</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="splash-loader" class="splash-loader-container">
+      <div class="splash-loader-content">
+        <span>Loading...</span>
+      </div>
+    </div>
+
+    <nav class="navbar">
+      <div class="container navbar-inner">
+        <div class="brand">Portfolio</div>
+        <div class="nav-links">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </div>
+        <div class="actions">
+          <button id="theme-toggle" class="theme-toggle">☀️</button>
+          <button id="mobile-menu-btn" class="mobile-menu-button">☰</button>
+        </div>
+      </div>
+    </nav>
+
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <p class="hero-label">Hello! I'm</p>
+        <h1 class="hero-heading">ABINET ALEMAYEHU</h1>
+        <p class="hero-subtitle">Full Stack Developer building beautiful and functional web experiences.</p>
+        <div class="hero-actions">
+          <button class="cta-button" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get in Touch</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <h3 class="card-title">Frontend Developer</h3>
+            <p class="card-meta">Tech Company — 2023 to Present</p>
+            <p class="card-text">Built responsive web applications using modern frameworks and clean interfaces.</p>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Junior Developer</h3>
+            <p class="card-meta">Startup — 2022 to 2023</p>
+            <p class="card-text">Developed and maintained web applications while collaborating with designers and product owners.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div id="projects-grid" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="about-text">I'm a passionate full-stack developer with a love for creating beautiful and functional web applications. I enjoy turning ideas into real products with clean code and polished interfaces.</p>
+        <div id="about-grid" class="about-grid"></div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="contact-info">📱 <a href="tel:+251907961689">+251 907961689</a></p>
+        <form id="contact-form" class="contact-form">
+          <div class="input-group">
+            <input type="text" id="name" placeholder="Your Name" required />
+            <span class="error-text" id="name-error"></span>
+          </div>
+          <div class="input-group">
+            <input type="email" id="email" placeholder="Your Email" required />
+            <span class="error-text" id="email-error"></span>
+          </div>
+          <div class="input-group">
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <span class="error-text" id="message-error"></span>
+          </div>
+          <button type="submit" class="cta-button">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <div id="toast" class="toast"></div>
+    <script src="./script.js"></script>
+  </body>
+</html>
